@@ -1,0 +1,149 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Colors */
+:root {
+  --white: #ffffff;
+  --light-blue: #eaf6ff;
+  --baby-blue: #4da3ff;
+  --orange: #ff9f43;
+  --dark: #2c3e50;
+  --gray: #666;
+}
+
+/* Body */
+body {
+  background-color: var(--light-blue);
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+/* Header & Navigation */
+header {
+  background: var(--white);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 15px 20px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: var(--dark);
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.nav a:hover,
+.nav a.active {
+  background-color: var(--baby-blue);
+  color: var(--white);
+}
+
+/* Main Content */
+main {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+main h1 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 2.5rem;
+}
+
+main p {
+  text-align: center;
+  color: var(--gray);
+  margin-bottom: 40px;
+}
+
+/* Cards */
+.card {
+  background: var(--white);
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-left: 6px solid var(--orange);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.card h2 {
+  margin-bottom: 10px;
+  color: var(--baby-blue);
+}
+
+.card p {
+  text-align: left;
+  color: var(--gray);
+}
+
+.card a {
+  display: inline-block;
+  margin: 8px 0;
+  color: var(--orange);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background: var(--white);
+  text-align: center;
+  padding: 20px;
+  margin-top: 60px;
+  font-weight: 500;
+  color: var(--dark);
+  border-top: 3px solid var(--baby-blue);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  main h1 {
+    font-size: 2rem;
+  }
+}
+/* Profile Image */
+.profile-container {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.profile-image {
+  width: 150px; /* Adjust size as needed */
+  height: 150px; /* Keep it square */
+  border-radius: 50%; /* Make it circular */
+  object-fit: cover; /* Ensure image fills the circle */
+  border: 5px solid var(--orange); /* Optional: Adds a border around the image */
+}
+
